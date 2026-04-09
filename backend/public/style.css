@@ -1,0 +1,272 @@
+/* ===== General Reset ===== */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: Arial, sans-serif;
+}
+
+body {
+	background: #e3f0ff;
+	color: #222;
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+}
+
+/* ===== Header ===== */
+header {
+	background: #1565c0;
+	color: #fff;
+	padding: 10px 0;
+}
+
+.header-content {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.logo {
+	display: flex;
+	align-items: center;
+}
+
+.logo-icon {
+	font-size: 24px;
+	margin-right: 8px;
+}
+
+nav ul {
+	list-style: none;
+	display: flex;
+	gap: 15px;
+}
+
+nav ul li a {
+	text-decoration: none;
+	color: #dfe6e9;
+	padding: 6px 12px;
+	border-radius: 4px;
+	transition: background 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+	background: #636e72;
+}
+
+/* ===== Container ===== */
+.container {
+	width: 90%;
+	max-width: 1000px;
+	margin: 0 auto;
+	padding: 20px;
+	flex: 1;
+}
+
+.page-title {
+	font-size: 24px;
+	margin-bottom: 20px;
+}
+
+/* ===== Login ===== */
+.login-container {
+	background: #fff;
+	padding: 30px;
+	max-width: 400px;
+	margin: 80px auto;
+	border-radius: 8px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.login-title {
+	text-align: center;
+	margin-bottom: 20px;
+}
+
+.form-group {
+	margin-bottom: 15px;
+}
+
+.form-group label {
+	font-weight: bold;
+	display: block;
+	margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+	width: 100%;
+	padding: 8px;
+	border: 1px solid #b2bec3;
+	border-radius: 4px;
+}
+
+textarea {
+	resize: vertical;
+}
+
+.btn {
+	background: #1976d2;
+	color: white;
+	padding: 10px 15px;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+	font-weight: bold;
+	transition: background 0.3s;
+}
+
+.btn:hover {
+	background: #42a5f5;
+}
+.btn {
+	background: #1976d2;
+	color: white;
+	padding: 10px 15px;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+	font-weight: bold;
+	transition: background 0.3s;
+}
+
+.btn:hover {
+	background: #42a5f5;
+}
+
+/* ===== Stats Cards ===== */
+.stats-container {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+	gap: 15px;
+	margin-bottom: 20px;
+}
+
+.stat-card {
+	background: #fff;
+	padding: 20px;
+	text-align: center;
+	border-radius: 8px;
+	box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.stat-number {
+	font-size: 28px;
+	font-weight: bold;
+	color: #0984e3;
+}
+
+.stat-label {
+	margin-top: 8px;
+	font-size: 14px;
+	color: #636e72;
+}
+
+/* ===== Report Items ===== */
+.card {
+	background: #fff;
+	padding: 20px;
+	border-radius: 8px;
+	margin-bottom: 20px;
+	box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.report-item {
+	border-bottom: 1px solid #dfe6e9;
+	padding: 10px 0;
+}
+
+.report-item:last-child {
+	border-bottom: none;
+}
+
+.report-header {
+	display: flex;
+	justify-content: space-between;
+	margin-bottom: 5px;
+	font-weight: bold;
+}
+
+.report-desc {
+	margin-bottom: 5px;
+}
+
+.report-status {
+	padding: 4px 8px;
+	border-radius: 4px;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+.status-pending { background: #ffeaa7; color: #2d3436; }
+.status-in-progress { background: #fab1a0; color: #2d3436; }
+.status-resolved { background: #55efc4; color: #2d3436; }
+
+/* ===== PC Cards ===== */
+.pc-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+	gap: 15px;
+}
+
+.pc-card {
+	background: #fff;
+	padding: 15px;
+	border-radius: 8px;
+	text-align: center;
+	box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.pc-id {
+	font-size: 18px;
+	font-weight: bold;
+}
+
+.pc-lab {
+	margin: 5px 0;
+	color: #636e72;
+}
+
+.pc-status {
+	padding: 4px 8px;
+	border-radius: 4px;
+	font-size: 13px;
+	font-weight: bold;
+}
+
+.status-working { background: #55efc4; }
+.status-faulty { background: #fab1a0; }
+
+/* ===== Tables ===== */
+table {
+	width: 100%;
+	border-collapse: collapse;
+	margin-top: 10px;
+}
+
+table th,
+table td {
+	border: 1px solid #b2bec3;
+	padding: 8px;
+	text-align: left;
+}
+
+table th {
+	background: #dfe6e9;
+}
+
+/* ===== Footer ===== */
+footer {
+	background: #2d3436;
+	color: white;
+	text-align: center;
+	padding: 10px 0;
+	margin-top: auto;
+}
+
+  
+ 
+  

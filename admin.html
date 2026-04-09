@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LabFix - Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container header-content">
+      <div class="logo"><span class="logo-icon">💻</span><h1>LabFix</h1></div>
+      <nav>
+        <ul>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="report.html">Report Fault</a></li>
+          <li><a href="pcs.html">PC Status</a></li>
+          <li><a href="admin.html" class="active">Admin</a></li>
+          <li><a href="help.html">Help</a></li>
+          <li><a href="index.html">Logout</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2 class="page-title">Admin Panel</h2>
+
+    <div class="card">
+      <h3>Manage Reports</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>PC</th>
+            <th>Issue</th>
+            <th>Status</th>
+            <th>Update</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>PC-07</td>
+            <td>Keyboard not working</td>
+            <td><span class="report-status status-pending">Pending</span></td>
+            <td>
+              <select>
+                <option>Pending</option>
+                <option>In Progress</option>
+                <option>Resolved</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td>PC-12</td>
+            <td>Monitor issue</td>
+            <td><span class="report-status status-in-progress">In Progress</span></td>
+            <td>
+              <select>
+                <option>Pending</option>
+                <option selected>In Progress</option>
+                <option>Resolved</option>
+              </select>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h3>Add New PC</h3>
+      <form id="add-pc-form">
+        <div class="form-group">
+          <label for="new-pc-id">PC ID</label>
+          <input type="text" id="new-pc-id" required>
+        </div>
+        <div class="form-group">
+          <label for="new-pc-lab">Lab</label>
+          <input type="text" id="new-pc-lab" required>
+        </div>
+        <button type="submit" class="btn">Add PC</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container"><p>&copy; 2023 LabFix</p></div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>

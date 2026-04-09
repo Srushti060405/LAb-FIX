@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LabFix - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <span class="logo-icon">💻</span>
+                <h1>LabFix</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="dashboard.html" class="nav-link active">Dashboard</a></li>
+                    <li><a href="report.html" class="nav-link">Report Fault</a></li>
+                    <li><a href="pcs.html" class="nav-link">PC Status</a></li>
+                    <li><a href="admin.html" class="nav-link">Admin</a></li>
+                    <li><a href="help.html" class="nav-link">Help</a></li>
+                    <li><a href="index.html" class="nav-link">Logout</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2 class="page-title">Dashboard</h2>
+        <div class="stats-container">
+            <div class="stat-card">
+                <div class="stat-number" id="total-pcs">0</div>
+                <div class="stat-label">Total PCs</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="working-pcs">0</div>
+                <div class="stat-label">Working PCs</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="faulty-pcs">0</div>
+                <div class="stat-label">Faulty PCs</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Recent Reports</h3>
+            <div id="recent-reports"></div>
+        </div>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
+
+
+

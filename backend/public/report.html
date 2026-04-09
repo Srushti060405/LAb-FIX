@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>LabFix - Report Fault</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+	<div class="container header-content">
+		<div class="logo"><span class="logo-icon">💻</span><h1>LabFix</h1></div>
+		<nav>
+			<ul>
+				<li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+				<li><a href="report.html" class="nav-link active">Report Fault</a></li>
+				<li><a href="pcs.html" class="nav-link">PC Status</a></li>
+				<li><a href="admin.html" class="nav-link">Admin</a></li>
+				<li><a href="help.html" class="nav-link">Help</a></li>
+				<li><a href="login.html" class="nav-link">Logout</a></li>
+			</ul>
+		</nav>
+	</div>
+</header>
+<main class="container">
+	<h2 class="page-title">Report Faulty PC</h2>
+	<div class="card">
+		<form id="report-form">
+			<div class="form-group">
+				<label for="floor-lab-select">Select Floor & Lab</label>
+				<select id="floor-lab-select" required>
+					<option value="">-- Select Floor & Lab --</option>
+					<option value="Floor 1 - Lab 101">Floor 1 - Lab 101</option>
+					<option value="Floor 1 - Lab 102">Floor 1 - Lab 102</option>
+					<option value="Floor 2 - Lab 201">Floor 2 - Lab 201</option>
+					<option value="Floor 2 - Lab 202">Floor 2 - Lab 202</option>
+					<option value="Floor 3 - Lab 301">Floor 3 - Lab 301</option>
+					<option value="Floor 3 - Lab 302">Floor 3 - Lab 302</option>
+					<option value="Floor 4 - Lab 401">Floor 4 - Lab 401</option>
+					<option value="Floor 4 - Lab 402">Floor 4 - Lab 402</option>
+					<option value="Floor 5 - Lab 501">Floor 5 - Lab 501</option>
+					<option value="Floor 5 - Lab 502">Floor 5 - Lab 502</option>
+					<option value="Floor 6 - Lab 601">Floor 6 - Lab 601</option>
+					<option value="Floor 6 - Lab 602">Floor 6 - Lab 602</option>
+				</select>
+			</div>
+			<div class="form-group">
+				<label for="issue-type">Issue Type</label>
+				<select id="issue-type" required>
+					<option value="">-- Select issue type --</option>
+					<option value="hardware">Hardware</option>
+					<option value="software">Software</option>
+					<option value="network">Network</option>
+					<option value="performance">Performance</option>
+					<option value="other">Other</option>
+				</select>
+			</div>
+			<div class="form-group">
+				<label for="issue-desc">Issue Description</label>
+				<textarea id="issue-desc" placeholder="Describe the issue..." required></textarea>
+			</div>
+			<div class="form-group">
+				<label for="reporter-name">Username</label>
+				<input type="text" id="reporter-name" required>
+			</div>
+			<div class="form-group">
+				<label for="contact">Contact</label>
+				<input type="text" id="contact" placeholder="Email or Phone" required>
+			</div>
+			<button type="submit" class="btn">Submit Report</button>
+		</form>
+	</div>
+</main>
+<footer>
+  <div class="container"><p>&copy; 2025 LabFix</p></div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
